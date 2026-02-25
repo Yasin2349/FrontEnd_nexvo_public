@@ -1,0 +1,11 @@
+{
+    "status": true,
+    "code": 201,
+    "message": "User registered successfully.",
+    "data": {
+        "access_token": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwOi8vZGFzaGJvYXJkLWFwaS54ZGdwYXkuY29tL2FwaS92MS9jdXN0b21lci9hdXRoL3JlZ2lzdGVyIiwiaWF0IjoxNzY3NTI4MDAxLCJleHAiOjE3Njc1Mjg5MDEsIm5iZiI6MTc2NzUyODAwMSwianRpIjoiZjdiMzA0NTctZDE3OC00NGMxLThkMDktYWE1MDNmNDk5Mjg4Iiwic3ViIjoiNSIsInBydiI6IjIzYmQ1Yzg5NDlmNjAwYWRiMzllNzAxYzQwMDg3MmRiN2E1OTc2ZjcifQ.1siOavYjzoWIZ7inhvLBl7xuHWnfFYj1VNTQS0BTmyM",
+        "token_type": "bearer",
+        "access_expires_at": "2026-01-04 15:45:01"
+    },
+    "errors": null
+}

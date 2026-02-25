@@ -1,0 +1,39 @@
+{
+  "name": "flowbite-app",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "nuxt build",
+    "dev": "nuxt dev",
+    "network": "nuxt dev --host 0.0.0.0 --port 3030",
+    "preview": "nuxt preview",
+    "postinstall": "nuxt prepare",
+    "lint": "eslint .",
+    "typecheck": "nuxt typecheck"
+  },
+  "dependencies": {
+    "@iconify-json/lucide": "^1.2.82",
+    "@iconify-json/simple-icons": "^1.2.63",
+    "@nuxt/ui": "^4.3.0",
+    "@nuxtjs/color-mode": "^4.0.0",
+    "@pinia/nuxt": "^0.11.3",
+    "@tailwindcss/vite": "^4.1.18",
+    "axios": "^1.13.2",
+    "flowbite": "^4.0.1",
+    "izitoast": "^1.4.0",
+    "nuxt": "^4.2.2",
+    "nuxt-toast": "^1.4.0",
+    "remixicon": "^4.8.0",
+    "tailwindcss": "^4.1.18",
+    "vee-validate": "^4.15.1",
+    "vue3-persian-datetime-picker": "^1.2.2",
+    "yup": "^1.7.1"
+  },
+  "devDependencies": {
+    "@nuxt/eslint": "^1.12.1",
+    "eslint": "^9.39.2",
+    "typescript": "^5.9.3",
+    "vue-tsc": "^3.2.1"
+  },
+  "packageManager": "pnpm@10.26.1"
+}

@@ -1,0 +1,11 @@
+{
+    "status": true,
+    "code": 200,
+    "message": "User logged in successfully.",
+    "data": {
+        "access_token": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwOi8vZGFzaGJvYXJkLWFwaS54ZGdwYXkuY29tL2FwaS92MS9jdXN0b21lci9hdXRoL2xvZ2luIiwiaWF0IjoxNzY3NTI3OTE1LCJleHAiOjE3Njc1Mjg4MTUsIm5iZiI6MTc2NzUyNzkxNSwianRpIjoiNmUwNTQ5MjUtZjQxZi00NGM0LTgzYjUtNjg0YTczNTJiZmE1Iiwic3ViIjoiMyIsInBydiI6IjIzYmQ1Yzg5NDlmNjAwYWRiMzllNzAxYzQwMDg3MmRiN2E1OTc2ZjcifQ.j0VYkx_X-wUJ2Hgv_3xm8zTTGEmt5wbDx3OjZmAnPF0",
+        "token_type": "bearer",
+        "access_expires_at": "2026-01-04 15:43:35"
+    },
+    "errors": null
+}

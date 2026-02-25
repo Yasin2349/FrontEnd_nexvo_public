@@ -1,0 +1,16 @@
+{
+    "status": true,
+    "code": 200,
+    "message": "Token refreshed.",
+    "data": {
+        "access_token": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwOi8vZGFzaGJvYXJkLWFwaS54ZGdwYXkuY29tL2FwaS92MS9jdXN0b21lci9hdXRoL3JlZnJlc2giLCJpYXQiOjE3Njc1Mjc4NzYsImV4cCI6MTc2NzUyODc3NiwibmJmIjoxNzY3NTI3ODc2LCJqdGkiOiI1ZDhiODIyNS1mMDhhLTQzM2UtYTY5NS04N2NhZjkwYTI0YWQiLCJzdWIiOiIzIiwicHJ2IjoiMjNiZDVjODk0OWY2MDBhZGIzOWU3MDFjNDAwODcyZGI3YTU5NzZmNyJ9.D2r0O92aKgYarNb9f0SeGe_DT7iOf9qlIR86fooEbvU",
+        "token_type": "bearer",
+        "access_expires_at": "2026-01-04 15:42:56",
+        "user_data": {
+            "name": "\u06cc\u0627\u0633\u06cc\u0646",
+            "family": "\u067e\u06cc\u0648\u0633\u062a\u0647",
+            "email": "yasin@gmail.com"
+        }
+    },
+    "errors": null
+}

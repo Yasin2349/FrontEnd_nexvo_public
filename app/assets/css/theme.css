@@ -1,0 +1,47 @@
+/* حالت لایت */
+html.light {
+  /* --ui-bg: #0f172a;    
+  --ui-text: #1f2937;
+  --ui-bg: #ffffff;
+  --ui-primary: #00dc82;
+  --ui-secondary: #22c55e;
+  --ui-muted: #6b7280;
+  --ui-border: #e5e7eb;
+  --ui-btn-hover:#dde8fffd;
+  --ui-btn-OpenMenu-hover:#073783;
+  --ui-btn-shutdown:#aa3131;
+  --ui-menu :#61b6ff6b; */
+  --ui-menu :#01004bb0;
+  --ui-bg: #d63636;    
+  --ui-text: #719aee;
+  --ui-bg: #020617;
+  --ui-primary: #00dc82;
+  --ui-secondary: #4ade80;
+  --ui-muted: #94a3b8;
+  --ui-border: #1e293b;
+  --ui-btn-hover:#3884ff81;
+  --ui-btn-OpenMenu-hover:#3d70c2ce;
+  --ui-btn-shutdown:#aa3131;
+  --ui-footer:#0d1038;
+  --ui-card-c1:#0c115c;
+} 
+
+/* حالت دارک */
+html.dark {
+  --ui-menu :#01004bb0;
+  --ui-bg: #d63636;    
+  --ui-text: #719aee;
+  --ui-bg: #020617;
+  --ui-primary: #00dc82;
+  --ui-secondary: #4ade80;
+  --ui-muted: #94a3b8;
+  --ui-border: #041530;
+  --ui-btn-hover:#3884ff81;
+  --ui-btn-OpenMenu-hover:#3d70c2ce;
+  --ui-btn-shutdown:#aa3131;
+  --ui-footer:#0d1038;
+  --ui-card-c1:#0c115c;
+  --ui-card-c2:#0d1038;
+  --ui-card-c3:#12197c;
+
+}
